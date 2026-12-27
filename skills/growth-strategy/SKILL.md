@@ -51,6 +51,7 @@ Product, price, gross margin, B2C or B2B, target market (default US), **where go
 |---|---|
 | Launch and manage Meta, Google or TikTok ads; tracking; policy | `paid-ads` |
 | Write ad copy | `ad-copy` |
+| Static image ads, layouts, brand-faithful AI image prompts | `static-ads` |
 | Video scripts, video teardown, creators | `ugc-video` |
 | Test creatives, weekly review, diagnose CPA | `ads-optimization` |
 | B2B prospecting, 开发信 | `cold-outreach` |

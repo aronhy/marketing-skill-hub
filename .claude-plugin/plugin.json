@@ -1,7 +1,7 @@
 {
   "name": "marketing-skill-hub",
-  "description": "13 overseas marketing skills (EN + 中文): growth strategy, Meta / Google / TikTok ads, multi-angle ad copy, UGC video teardown, ads optimization, cold email & 开发信, email marketing, 私域 sales, organic social media, network environment checks, SEO & GEO, TikTok Shop, customer support & chargebacks.",
-  "version": "2.7.0",
+  "description": "14 overseas marketing skills (EN + 中文): growth strategy, Meta / Google / TikTok ads, multi-angle ad copy, static image ads, UGC video teardown, ads optimization, cold email & 开发信, email marketing, 私域 sales, organic social media, network environment checks, SEO & GEO, TikTok Shop, customer support & chargebacks.",
+  "version": "2.8.0",
   "author": {
     "name": "Aron Houyu",
     "url": "https://x.com/aronhouyu"
@@ -9,5 +9,5 @@
   "homepage": "https://github.com/aronhy/marketing-skill-hub",
   "repository": "https://github.com/aronhy/marketing-skill-hub",
   "license": "CC-BY-NC-4.0",
-  "keywords": ["marketing", "meta-ads", "google-ads", "tiktok-ads", "tiktok-shop", "seo", "geo", "ugc", "cold-email", "customer-support", "cross-border"]
+  "keywords": ["marketing", "meta-ads", "google-ads", "tiktok-ads", "static-ads", "tiktok-shop", "seo", "geo", "ugc", "cold-email", "customer-support", "cross-border"]
 }

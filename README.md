@@ -1,8 +1,8 @@
 # Overseas Marketing Skills · 海外营销技能库
 
-> Agent Skills for taking a product overseas (default market: United States): Meta, Google and TikTok ads, multi-angle ad copy, UGC video, campaign reviews, cold email and outreach, creators, email marketing, 私域 (private-traffic) sales, organic social media, SEO & AI search (GEO), TikTok Shop, customer support & chargebacks, and network environment checks. Install them into Claude, Codex, Cursor or any agent that supports the Agent Skills spec, and your AI works like an overseas growth team.
+> Agent Skills for taking a product overseas (default market: United States): Meta, Google and TikTok ads, multi-angle ad copy, static image ads, UGC video, campaign reviews, cold email and outreach, creators, email marketing, 私域 (private-traffic) sales, organic social media, SEO & AI search (GEO), TikTok Shop, customer support & chargebacks, and network environment checks. Install them into Claude, Codex, Cursor or any agent that supports the Agent Skills spec, and your AI works like an overseas growth team.
 >
-> 海外营销 Agent Skills 技能库（默认美国市场）：Meta / Google / TikTok 广告投放、多角度文案、UGC 视频、投放复盘、冷邮件与开发信、达人合作、邮件营销、私域成交、社媒运营、SEO 与 AI 搜索优化（GEO）、TikTok Shop 美区小店、海外客服与拒付处理、网络环境检测。装进 Claude、Codex、Cursor 等支持 Agent Skills 规范的 AI 工具，让你的 AI 像一支出海增长团队一样干活。
+> 海外营销 Agent Skills 技能库（默认美国市场）：Meta / Google / TikTok 广告投放、多角度文案、电商静态广告图、UGC 视频、投放复盘、冷邮件与开发信、达人合作、邮件营销、私域成交、社媒运营、SEO 与 AI 搜索优化（GEO）、TikTok Shop 美区小店、海外客服与拒付处理、网络环境检测。装进 Claude、Codex、Cursor 等支持 Agent Skills 规范的 AI 工具，让你的 AI 像一支出海增长团队一样干活。
 
 [English](#english) · [中文](#中文)
 
@@ -65,6 +65,7 @@ Not sure where to start? Use `growth-strategy`. It builds a 90-day plan and poin
 | 11 | `seo-geo` | Organic search & AI search (GEO): Shopify/independent store technical & on-page SEO, Schema/JSON-LD, and citation-ready pages for ChatGPT, Perplexity and Google AI Overviews |
 | 12 | `tiktok-shop` | TikTok Shop US operations: unit economics, local US fulfillment SLAs, listings, affiliate seeding, commission tiers, shoppable videos, LIVE basics and GMV Max coordination |
 | 13 | `customer-support-and-disputes` | Overseas customer support, returns, native English reply templates (WISMO, delays, refunds), Stripe/PayPal chargeback prevention & evidence packets, and FTC-compliant review replies |
+| 14 | `static-ads` | High-converting ecommerce static image ads: Andromeda-ready concept diversity, 8 proven layouts, cold-traffic hook test, brand font reference sheets, distortion-free product placement and `<200`-word stateless AI image prompts |
 
 ### How a skill is structured
 
@@ -165,6 +166,7 @@ cp -r marketing-skill-hub/skills/* ~/.claude/skills/
 | 11 | `seo-geo` | SEO 与 AI 搜索优化（GEO）：独立站技术/商品页/集合页 SEO、结构化数据（JSON-LD），以及面向 ChatGPT、Perplexity、Google AI Overviews 的可引用内容优化 |
 | 12 | `tiktok-shop` | TikTok Shop 美区小店：小店算账、本地履约与 FBT、商品卡优化、达人联盟寄样与佣金、挂车短视频、直播基础与 GMV Max 配合 |
 | 13 | `customer-support-and-disputes` | 海外客服与拒付处理：物流延迟/破损/退换货地道英文回复模板、退款不退货算账、Stripe/PayPal 拒付预防与申诉证据包、合规回复差评 |
+| 14 | `static-ads` | 电商投流静态广告图：Andromeda 异构概念排期、8 种高转化静态版式、冷流量遮图盲测、官网真实字体参考表、禁描外观保真铁律与 200 词内无状态生图提示词 |
 
 ### 技能文件结构
 

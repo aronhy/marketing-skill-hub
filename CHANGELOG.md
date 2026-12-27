@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.8.0 (2026-12-27)
+
+- Added `static-ads` (电商投流静态广告图): Andromeda-ready concept diversity planning, 8 proven ecommerce static layouts, cold-traffic cover-the-image hook test, brand font reference-sheet workflow (`type-reference.png`), distortion-free product placement rules, `<200`-word stateless coordinate prompts for AI image models or designers, and CoreSeat / Brightwell worked examples
+
 ## 2.7.0 (2026-11-25)
 
 - Added `seo-geo`: ecommerce SEO for Shopify/independent stores + GEO (Generative Engine Optimization) for ChatGPT, Perplexity and Google AI Overviews, with CoreSeat worked examples and JSON-LD template
